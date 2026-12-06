@@ -1,10 +1,10 @@
 # Пифагоров треугольник с тремя равносторонними надстройками (PT3E)
 
 > **Английское название:** *Pythagorean Triangle — Three Equilateral Extensions (**PT3E**)*  
-> **Предлагаемое имя GitHub-репозитория:** `pythagorean-triangle-three-equilateral-extensions`  
+> **Публичный GitHub-репозиторий:** [`a50kv109/Pythagorean-Triangle-Three-Equilateral-Extensions`](https://github.com/a50kv109/Pythagorean-Triangle-Three-Equilateral-Extensions) *(опубликован, открытый исходный код по [MIT License](./LICENSE))*  
 > **Важное уточнение:** **PT3E** исследует **геометрическую конструкцию и систему математических отношений на ней** — один прямоугольный треугольник $\triangle OAB$ с тремя внешними равносторонними треугольниками ($T_a, T_b, T_c$) и их вписанными окружностями ($K_a, K_b, K_c$), а **не** целочисленные пифагоровы тройки (*Pythagorean Triples*). Проект является самостоятельным и **не объединяется** со смежным стендом [*Pythagoras — Four Circles*](https://github.com/a50kv109/Pythagoras-circles-Canon-Geometry-lab).
 
-[English version (`README.md`)](./README.md) | **Русская версия** | [Журнал изменений (`CHANGELOG.md`)](./CHANGELOG.md)
+[English version (`README.md`)](./README.md) | **Русская версия** | [Журнал изменений (`CHANGELOG.md`)](./CHANGELOG.md) | [Лицензия (`MIT`)](./LICENSE)
 
 ---
 
@@ -136,6 +136,10 @@ npm run build    # Сборка production-версии
 
 ---
 
-## 7. Примечание о лицензировании
+## 7. Лицензия (License)
 
-Создание корневого файла `LICENSE` **намеренно отложено** до отдельной проверки происхождения всех включённых материалов, сторонних зависимостей и прав на исходный код *(внутри `src/` сохранены исходные шаблонные заголовки `SPDX-License-Identifier: MIT`)*.
+Репозиторий уже опубликован и открыт для **образовательного, исследовательского и практического использования**.
+
+Оригинальный исходный код и документация проекта **Pythagorean Triangle — Three Equilateral Extensions (PT3E)** распространяются под лицензией **MIT License** (`Copyright (c) 2026 a50kv109`) в пределах прав автора. Полный текст лицензии приведён в файле [`LICENSE`](./LICENSE).
+
+Сторонние библиотеки, шрифты и внешние зависимости продолжают распространяться на условиях собственных лицензий (сводку прямых зависимостей и заметки о происхождении вложенных файлов см. в [`docs/PUBLICATION_READINESS_AUDIT.md`](./docs/PUBLICATION_READINESS_AUDIT.md)).

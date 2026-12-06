@@ -1,9 +1,9 @@
 # Pythagorean Triangle — Three Equilateral Extensions (PT3E)
 
-> **Proposed GitHub repository:** `pythagorean-triangle-three-equilateral-extensions`  
+> **Public GitHub repository:** [`a50kv109/Pythagorean-Triangle-Three-Equilateral-Extensions`](https://github.com/a50kv109/Pythagorean-Triangle-Three-Equilateral-Extensions) *(published, open-source under the [MIT License](./LICENSE))*  
 > **Scope note:** **PT3E** studies a **geometric construction and its system of mathematical relations** — one right triangle $\triangle OAB$ with three exterior equilateral triangles ($T_a, T_b, T_c$) and their inscribed circles ($K_a, K_b, K_c$) — **not** integer *Pythagorean Triples*. It is an independent project kept strictly separate from the sibling stand [*Pythagoras — Four Circles*](https://github.com/a50kv109/Pythagoras-circles-Canon-Geometry-lab).
 
-**English** | [Русская версия (`README_RU.md`)](./README_RU.md) | [Changelog (`CHANGELOG.md`)](./CHANGELOG.md)
+**English** | [Русская версия (`README_RU.md`)](./README_RU.md) | [Changelog (`CHANGELOG.md`)](./CHANGELOG.md) | [License (`MIT`)](./LICENSE)
 
 ---
 
@@ -135,6 +135,10 @@ npm run build    # Production build
 
 ---
 
-## 7. Licensing Note
+## 7. License
 
-A root `LICENSE` file is **intentionally deferred** pending provenance and dependency-rights review before public GitHub release *(individual source files in `src/` currently contain template `SPDX-License-Identifier: MIT` headers)*.
+This repository is publicly available as an open-source project intended for **educational, research, and practical use**.
+
+Original source code and documentation of **Pythagorean Triangle — Three Equilateral Extensions (PT3E)** are licensed under the **MIT License** (`Copyright (c) 2026 a50kv109`), within the scope of the author's rights. See the full license text in [`LICENSE`](./LICENSE).
+
+Third-party libraries, fonts, and external dependencies remain licensed under their own respective licenses (see [`docs/PUBLICATION_READINESS_AUDIT.md`](./docs/PUBLICATION_READINESS_AUDIT.md) for the summary of direct dependencies and asset-provenance notes).
