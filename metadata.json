@@ -1,0 +1,8 @@
+{
+  "name": "Pythagoras Equilateral Triangle Geometry Lab",
+  "description": "Interactive geometric research laboratory exploring the Pythagorean theorem through exterior equilateral triangles constructed on the sides of right triangle OAB under the unified Pythagoras — Four Circles geometric canon (O=(0,0), A=(0,a) on +Y, B=(b,0) on +X).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
